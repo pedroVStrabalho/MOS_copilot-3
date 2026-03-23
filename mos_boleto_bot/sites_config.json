@@ -1,0 +1,20 @@
+{
+    "portal_mos_exemplo": {
+        "aliases": [
+            "mos",
+            "portal mos",
+            "site mos",
+            "boleto mos"
+        ],
+        "login_url": "https://SEU-SITE-AQUI/login",
+        "username_env": "PORTALMOS_USER",
+        "password_env": "PORTALMOS_PASS",
+        "selectors": {
+            "username": "input[name='username']",
+            "password": "input[name='password']",
+            "login_button": "button[type='submit']",
+            "download_button": "a[href*='pdf']"
+        },
+        "post_login_wait_seconds": 8
+    }
+}

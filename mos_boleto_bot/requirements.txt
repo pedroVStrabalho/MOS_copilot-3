@@ -1,0 +1,9 @@
+streamlit
+pandas
+openpyxl
+python-dotenv
+playwright
+pdfplumber
+pypdfium2
+pytesseract
+Pillow
